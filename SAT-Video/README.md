@@ -53,6 +53,21 @@ python make_video.py render ..\SAT_v2_KH.mp4
 `make_draft_voice.py` makes a quick Microsoft-voice draft in `voice_draft/` (set `VOICE_DIR=voice_draft`) to lay out
 animations without waiting for the cloned voice.
 
+## PowerPoint v3.0 — the v2 video as slides (2026-11-27)
+
+`Security Awareness Training_V3.0.pptx` — 33 slides in the order of `SAT_v2_KH.mp4`: the 23 slides of v2.0 (Telegram
+screens now show Sorn Leakhna, +855 87 222 045; title slide introduces Leakhna) plus the 10 cartoon examples. Each
+example slide shows two moments of the cartoon — ✕ the mistake and ✓ the right way — with Khmer + English captions and
+the lesson in a green box (the sorting game and "clicked by mistake" use one picture + the four levels / three steps).
+Same build as v2.0: editable shapes, fade transitions, items appear one after another, narration in the speaker notes.
+
+```
+cd video_v2; python make_video.py preview 1; copy _video.html _cap.html     # the page the pictures come from
+cd ..\pptx_v3
+python capture.py        # -> cap/ (cartoon panels as JPEG; moments are listed in SHOTS)
+python build_pptx.py     # -> ../Security Awareness Training_V3.0.pptx
+```
+
 ## PowerPoint v2.0 in the video's look
 
 `Security Awareness Training_V2.0.pptx` — 23 slides, same order as v1.2. Titles, bullets, cards, numbers and the
