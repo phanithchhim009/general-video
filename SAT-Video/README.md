@@ -4,9 +4,11 @@ Made only from `Security Awareness Training_V1.2.pptx` (GRC team, 23 slides), wi
 Khmer voice (one voice; English words said the English way, ISO = "eye-so"), English subtitles,
 presented by the GRC robot (no name — it says "ខ្ញុំជា Robot").
 
+The finished video is now **`SAT_v2_KH.mp4`** (+ `.srt`, 13:15, see below). The v1.2 video (`SAT_v1.2_KH.mp4`, 8:52) was
+removed on 2026-11-27 (still in git history); its project files in `video/` stay, the PowerPoint v2.0 is built from them.
+
 | File | What it is |
 |---|---|
-| `SAT_v1.2_KH.mp4` (+ `.srt`) | The video, 1920×1080, about 8:52 |
 | `video/narration.json` | 23 scenes, one per slide: Khmer narration (`say`) + English subtitle (`sub`) |
 | `video/deck.html` | All visuals: password-strength simulator, crack-time gauges, HTTP vs HTTPS browser, desk (Win+L lock), BYOD, classification chevrons, phishing SMS on an iPhone, the deck's phishing email with animated red flags, file-type wall, and the four Telegram steps on an iPhone (iOS screens in `SCR`, step-by-step taps in `FLOWS`) |
 | `video/robot.svg` | GRC robot (badge "GRC") |
@@ -18,6 +20,38 @@ cd video
 python make_video.py preview 20,120,300                               # still frames
 python make_video.py render ..\SAT_v1.2_KH.mp4
 ```
+
+## v2 video — with cartoon examples (`video_v2/`, 2026-11-26)
+
+`SAT_v2_KH.mp4` (+ `.srt`): 1920×1080, 13:15, 143 English subtitles.
+For non-technical staff: the 23 scenes of v1.2 plus 10 cartoon examples with **សន លក្ខណា (Sorn Leakhna)**
+(the Telegram simulator shows Sorn Leakhna, +855 87 222 045). Each example shows the mistake (✕ ខុស) and the right way (✓ ត្រូវ).
+
+| After | Example |
+|---|---|
+| crack | ex_password — "Leakhna1995" guessed from a Facebook birthday post; passphrase `Nham-BayCha-2Chan-Pruk!` |
+| internet | ex_internet — "You won an iPhone!" pop-up → fake card form → close it |
+| desk | ex_desk — coffee break with the screen open, visitor photographs salaries; try again with Win + L |
+| byod | ex_byod — phone left on a tuk-tuk; passcode + call IT Helpdesk → remote wipe |
+| classify | ex_classify — sorting game: brochure / staff phone list / salary table / business plan |
+| phishing | ex_call — "IT team" phone call asking for the OTP |
+| email | ex_boss — fake Managing Director email from Gmail asking for an urgent transfer |
+| files | ex_files — `Salary_2026.pdf.exe` in a Telegram group → ransomware |
+| telegram | ex_telegram — "send me back the code" from a stolen friend's account |
+| tgpasscode | ex_oops — clicked by mistake: disconnect, change password, report to IT + GRC |
+
+Voice: `voice_ref.wav` (the chosen voice, made with VoxCPM2 on KamVox) cloned on this PC with the open VoxCPM2 model
+(`video-tool/tools/voxcpm-venv`, weights in `video-tool/tools/hf-cache`, CPU only, about 40 s per second of speech).
+
+```
+cd video_v2
+$env:VOX_REF="voice_ref_short.wav"; $env:VOX_STEPS="5"
+..\..\video-tool\tools\voxcpm-venv\Scripts\python.exe make_voice.py          # all scenes (or: make_voice.py ex_desk,intro)
+python make_video.py preview 160,300                                          # still frames
+python make_video.py render ..\SAT_v2_KH.mp4
+```
+`make_draft_voice.py` makes a quick Microsoft-voice draft in `voice_draft/` (set `VOICE_DIR=voice_draft`) to lay out
+animations without waiting for the cloned voice.
 
 ## PowerPoint v2.0 in the video's look
 

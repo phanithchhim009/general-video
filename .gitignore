@@ -11,6 +11,9 @@
 **/preview/
 **/voice_old/
 **/_video.html
+**/voice_draft/
+**/voice/_cache/
+**/voice/_test*.wav
 **/_bang.wav
 **/_engine.wav
 *.log

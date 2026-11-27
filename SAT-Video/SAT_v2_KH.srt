@@ -1,0 +1,571 @@
+1
+00:00:01,700 --> 00:00:08,370
+Hello everyone! I'm a robot assistant of the Governance, Risk and Compliance team — GRC.
+
+2
+00:00:08,370 --> 00:00:13,520
+Today I'll take you through Information Security Awareness Training.
+
+3
+00:00:13,520 --> 00:00:17,530
+Our goal: protecting our digital workplace, together.
+
+4
+00:00:17,530 --> 00:00:23,740
+In this course there are many real-life examples with Sorn Leakhna, our colleague.
+
+5
+00:00:25,040 --> 00:00:30,370
+Here is what we will cover. One: introduction and why it matters.
+
+6
+00:00:30,370 --> 00:00:33,480
+Two: best practice for cyber security.
+
+7
+00:00:33,480 --> 00:00:38,400
+Three: information classification. Four: social engineering.
+
+8
+00:00:38,400 --> 00:00:42,090
+Five: email and Telegram security guidelines.
+
+9
+00:00:42,090 --> 00:00:44,880
+And finally, a summary and a quiz.
+
+10
+00:00:46,180 --> 00:00:50,200
+What is information security awareness training?
+
+11
+00:00:50,200 --> 00:00:55,800
+It's an educational program that helps every employee spot threats.
+
+12
+00:00:55,800 --> 00:00:59,820
+Keep data secure. And build safe digital habits.
+
+13
+00:01:01,120 --> 00:01:10,700
+Why does it matter? One: it reduces human error and cyber attacks, helping employees avoid phishing, scams and security mistakes.
+
+14
+00:01:10,700 --> 00:01:17,090
+Two: it builds a security culture, because cybersecurity is everyone's responsibility.
+
+15
+00:01:17,090 --> 00:01:22,880
+Three: it protects our assets, preventing data leaks and keeping client trust.
+
+16
+00:01:22,880 --> 00:01:27,560
+Four: it meets compliance requirements such as ISO and PCI DSS.
+
+17
+00:01:29,010 --> 00:01:33,230
+Let's start with best practice for cyber security.
+
+18
+00:01:33,230 --> 00:01:42,780
+There are four common weak spots: password security, internet safety, clear desk and clear screen, and bring your own device — BYOD.
+
+19
+00:01:42,780 --> 00:01:46,100
+Most incidents start right here, with the basics.
+
+20
+00:01:47,400 --> 00:01:55,170
+Number one: password security. Never share your password, change it regularly, and turn on two-factor authentication — 2FA.
+
+21
+00:01:55,170 --> 00:02:00,160
+When you create a password, use at least 12 characters — the longer the better.
+
+22
+00:02:00,160 --> 00:02:04,080
+Mix upper and lower case letters, numbers and special symbols.
+
+23
+00:02:04,080 --> 00:02:06,740
+Use a different password for each account.
+
+24
+00:02:06,740 --> 00:02:11,160
+And avoid personal information like birthdays, pet names or addresses.
+
+25
+00:02:12,460 --> 00:02:22,370
+Look at the difference. A very weak password like qwerty or 123456 can be cracked in seconds to minutes.
+
+26
+00:02:22,370 --> 00:02:25,990
+A good password takes months to years.
+
+27
+00:02:25,990 --> 00:02:35,140
+A strong password can take centuries. The difference is just a little effort when you create it.
+
+28
+00:02:36,440 --> 00:02:41,490
+Let's look at a real example. Leakhna uses a name and birth year as the password: Leakhna1995.
+
+29
+00:02:41,490 --> 00:02:45,850
+On Facebook, Leakhna posted a birthday photo that shows the name and age clearly.
+
+30
+00:02:45,850 --> 00:02:50,470
+A thief just looks at Facebook, tries two or three guesses, and gets into the account.
+
+31
+00:02:50,470 --> 00:02:54,830
+A better way is a passphrase: easy for you to remember, hard for others to guess.
+
+32
+00:02:54,830 --> 00:03:01,870
+For example, "I eat two plates of fried rice every morning", written in Latin letters with numbers and symbols, like on the screen.
+
+33
+00:03:01,870 --> 00:03:04,880
+It's long, easy to remember, and a thief can't guess it.
+
+34
+00:03:06,180 --> 00:03:14,690
+Number two: internet safety. On an HTTP website the data is not encrypted, so an attacker can read your password.
+
+35
+00:03:14,690 --> 00:03:19,670
+HTTPS encrypts the data, so the attacker only sees scrambled text.
+
+36
+00:03:19,670 --> 00:03:23,060
+Always make sure a website starts with https.
+
+37
+00:03:23,060 --> 00:03:32,470
+Don't share sensitive information on public platforms, download files only from trusted sources, and don't click unknown ads.
+
+38
+00:03:32,470 --> 00:03:39,180
+Remember: you have to be right all the time, but an attacker only needs to be right once.
+
+39
+00:03:40,480 --> 00:03:46,100
+Another example. While Leakhna is reading the news, a pop-up suddenly appears: "Congratulations!
+
+40
+00:03:46,100 --> 00:03:53,880
+You won an iPhone. Click here to claim it." After the click, it asks for a bank card number to pay a delivery fee of only one dollar.
+
+41
+00:03:53,880 --> 00:03:59,200
+In fact, this is a fake website that steals card numbers and takes money from your account.
+
+42
+00:03:59,200 --> 00:04:02,890
+Remember: if you didn't enter a contest, you can't win a prize.
+
+43
+00:04:02,890 --> 00:04:06,400
+Check the website address, and close that pop-up right away.
+
+44
+00:04:07,850 --> 00:04:10,640
+Number three: clear desk and clear screen.
+
+45
+00:04:10,640 --> 00:04:16,060
+Lock your computer with Windows + L every time you leave your desk.
+
+46
+00:04:16,060 --> 00:04:20,420
+Keep sensitive files and USB drives in locked drawers or cabinets.
+
+47
+00:04:20,420 --> 00:04:24,130
+Erase whiteboards and clear your notes after meetings.
+
+48
+00:04:24,130 --> 00:04:26,140
+Pick up printed documents immediately.
+
+49
+00:04:26,140 --> 00:04:29,500
+And never write passwords on paper or sticky notes!
+
+50
+00:04:30,800 --> 00:04:35,760
+Watch this story. Leakhna gets up to fetch a coffee and leaves the computer open, not locked.
+
+51
+00:04:35,760 --> 00:04:43,070
+A visitor walks past, sees the staff salary table on the screen and takes a photo — and a photo of the sticky note with the password too.
+
+52
+00:04:43,070 --> 00:04:46,060
+In just one minute, confidential information has leaked.
+
+53
+00:04:46,060 --> 00:04:53,800
+Now, let's try again. Before getting up, Leakhna presses Windows + L: the screen locks at once, and there's no password note on the desk anymore.
+
+54
+00:04:53,800 --> 00:04:56,360
+It takes one second, and it protects everything.
+
+55
+00:04:57,660 --> 00:05:04,440
+Number four: bring your own device. Install the required firewall, antivirus or EDR.
+
+56
+00:05:04,440 --> 00:05:07,750
+Update the OS and applications regularly.
+
+57
+00:05:07,750 --> 00:05:12,270
+MFA is always required when accessing company resources.
+
+58
+00:05:12,270 --> 00:05:20,980
+Encrypt data at rest and in transit. And if a device is lost or stolen, contact the IT Helpdesk immediately.
+
+59
+00:05:22,280 --> 00:05:27,910
+An example about your own device. Leakhna leaves a phone on a tuk-tuk on the way home.
+
+60
+00:05:27,910 --> 00:05:31,060
+On that phone are work emails and company files.
+
+61
+00:05:31,060 --> 00:05:36,300
+Luckily, the phone has a passcode, and Leakhna calls the IT Helpdesk right away.
+
+62
+00:05:36,300 --> 00:05:41,730
+The IT team blocks the account and wipes the company data remotely, within minutes.
+
+63
+00:05:41,730 --> 00:05:49,200
+So the data stays safe. Don't be afraid or embarrassed when you lose a device — the faster you report, the better.
+
+64
+00:05:50,500 --> 00:05:58,980
+Next, information classification. Information is classified into four levels, with sensitivity increasing from low to critical.
+
+65
+00:05:58,980 --> 00:06:04,180
+Public: product promotions and news. Internal: newsletters and form templates.
+
+66
+00:06:04,180 --> 00:06:08,850
+Confidential: medical information, department data and staff salaries.
+
+67
+00:06:08,850 --> 00:06:14,460
+And Restricted, the most sensitive: license keys, profit figures and business plans.
+
+68
+00:06:15,760 --> 00:06:19,900
+Let's play a little game. Which level does each document belong to?
+
+69
+00:06:19,900 --> 00:06:23,610
+A product brochure is Public — you can give it to customers.
+
+70
+00:06:23,610 --> 00:06:27,750
+The staff phone list is Internal — for use inside the company only.
+
+71
+00:06:27,750 --> 00:06:32,130
+The salary table is Confidential — only the people involved may see it.
+
+72
+00:06:32,130 --> 00:06:37,080
+And next year's business plan is Restricted — it needs the strongest protection.
+
+73
+00:06:37,080 --> 00:06:41,400
+Before you share any document, always ask yourself: which level is it?
+
+74
+00:06:42,700 --> 00:06:49,280
+Now, social engineering. Phishing is a type of online scam, usually sent by email, SMS or phone call.
+
+75
+00:06:49,280 --> 00:06:56,120
+Its purpose is to steal your credentials and sensitive information, or to install malware and ransomware.
+
+76
+00:06:56,120 --> 00:07:01,980
+It tricks you into clicking a link and entering information, or downloading an attachment.
+
+77
+00:07:03,280 --> 00:07:11,220
+Phishing doesn't only come by email. One day, Leakhna gets a phone call from someone who claims to be from the IT team.
+
+78
+00:07:11,220 --> 00:07:19,560
+The caller says Leakhna's account has a problem and asks for the six-digit OTP code that was just sent, to fix it right away.
+
+79
+00:07:19,560 --> 00:07:24,830
+This is a scam! The IT team or a bank never asks for your password or OTP code.
+
+80
+00:07:24,830 --> 00:07:30,640
+Leakhna politely says no, hangs up, and calls the official IT Helpdesk number to check.
+
+81
+00:07:31,940 --> 00:07:36,720
+Let's look at a phishing email. One: an urgent, alarming subject.
+
+82
+00:07:36,720 --> 00:07:41,570
+Two: a fake email address — look, it ends in dot con, not dot com.
+
+83
+00:07:41,570 --> 00:07:45,390
+Three: a phishing link that leads to a fake website.
+
+84
+00:07:45,390 --> 00:07:54,800
+So verify the sender, beware of urgency or threats, don't click suspicious links or attachments, and check for grammar mistakes.
+
+85
+00:07:54,800 --> 00:07:59,500
+When you see these signs, it is about 80% likely to be phishing.
+
+86
+00:08:00,800 --> 00:08:08,700
+Email security means protecting email accounts, communication and data from unauthorized access, phishing, malware and scams.
+
+87
+00:08:08,700 --> 00:08:13,750
+When a suspicious email arrives: do not click its links or open its attachments.
+
+88
+00:08:13,750 --> 00:08:20,320
+Do not forward it to colleagues. Report it with the official reporting tool, to alert the security team.
+
+89
+00:08:20,320 --> 00:08:21,960
+Then delete it completely.
+
+90
+00:08:23,260 --> 00:08:29,510
+Another email example. Leakhna gets an email under the Managing Director's name: "Very urgent, I'm in a meeting.
+
+91
+00:08:29,510 --> 00:08:38,720
+Transfer five thousand dollars to this account now, and don't tell anyone." Look closely: the name is right, but the address is a Gmail address, not a company email.
+
+92
+00:08:38,720 --> 00:08:42,120
+The words "urgent" and "don't tell anyone" are warning signs.
+
+93
+00:08:42,120 --> 00:08:47,420
+Leakhna doesn't reply to the email, but calls the director directly on a known number to check.
+
+94
+00:08:47,420 --> 00:08:50,100
+And in fact, the director never sent that email!
+
+95
+00:08:51,400 --> 00:09:00,060
+Some attachments are very high risk. Never open untrusted files ending in .exe, .bat, .vbs, .html or .scr.
+
+96
+00:09:00,060 --> 00:09:09,120
+Word, Excel, PowerPoint, images and PDF files are lower risk — but still check the source before you open them.
+
+97
+00:09:10,420 --> 00:09:18,150
+Look at this file. In a Telegram group, someone sends a file called "Salary 2026" that looks like a normal PDF.
+
+98
+00:09:18,150 --> 00:09:23,370
+But the full name ends in .exe — it's a malware program disguised as a PDF.
+
+99
+00:09:23,370 --> 00:09:29,150
+If you open it, ransomware can lock every file on the computer and demand a ransom.
+
+100
+00:09:29,150 --> 00:09:35,700
+So check the file ending carefully, and if you're not sure, ask the IT team before opening it.
+
+101
+00:09:37,000 --> 00:09:41,300
+Now let's make your Telegram account more secure and private.
+
+102
+00:09:41,300 --> 00:09:45,460
+There are four key settings: turn on two-step verification.
+
+103
+00:09:45,460 --> 00:09:49,130
+Check for suspicious devices and end those sessions.
+
+104
+00:09:49,130 --> 00:09:53,570
+Turn off automatic file download. And turn on a local passcode.
+
+105
+00:09:53,570 --> 00:09:58,440
+Before I show each step, let's see why these settings matter so much.
+
+106
+00:09:59,740 --> 00:10:11,960
+This trick happens very often. Leakhna gets a Telegram message from a close friend: "Sorry, I sent a code to you by mistake, please send it back to me." Right then, Leakhna receives a five-digit Telegram login code.
+
+107
+00:10:11,960 --> 00:10:18,150
+In fact, the friend's account has already been stolen, and the thief is trying to get into Leakhna's account.
+
+108
+00:10:18,150 --> 00:10:25,940
+If Leakhna sends that code, the thief takes over the account and goes on scamming all your friends — asking to borrow money, for example.
+
+109
+00:10:25,940 --> 00:10:29,120
+Never send a Telegram code to anyone, not even a friend.
+
+110
+00:10:29,120 --> 00:10:32,300
+And turn on two-step verification, as I'll show you now.
+
+111
+00:10:33,600 --> 00:10:39,090
+First, turn on two-step verification. Go to Settings and tap Privacy and Security.
+
+112
+00:10:39,090 --> 00:10:44,310
+Tap Two-Step Verification. Type a new password, then type it again to confirm.
+
+113
+00:10:44,310 --> 00:10:50,930
+Then add a recovery email — highly recommended — so you can get the password back if you forget it.
+
+114
+00:10:50,930 --> 00:10:55,280
+Now a thief can't get into your account, even with your SMS code.
+
+115
+00:10:56,580 --> 00:11:02,280
+Second, check for suspicious devices. In Settings, tap Devices to see all your sessions.
+
+116
+00:11:02,280 --> 00:11:07,200
+Check carefully: a device or location you don't recognize is a warning sign.
+
+117
+00:11:07,200 --> 00:11:11,860
+Tap Terminate All Other Sessions to end all other sessions, and confirm.
+
+118
+00:11:13,310 --> 00:11:15,760
+Third, turn off automatic file download.
+
+119
+00:11:15,760 --> 00:11:18,540
+Go to Settings and tap Data and Storage.
+
+120
+00:11:18,540 --> 00:11:24,420
+Under Automatic Media Download, switch off automatic download for photos, videos and files.
+
+121
+00:11:24,420 --> 00:11:29,040
+That way, unknown files are never saved to your device without you knowing.
+
+122
+00:11:30,490 --> 00:11:34,230
+Fourth, turn on a local passcode — recommended for privacy.
+
+123
+00:11:34,230 --> 00:11:39,500
+Go to Settings, then Privacy and Security, and tap Passcode and Face ID.
+
+124
+00:11:39,500 --> 00:11:42,530
+Tap Turn Passcode On and type your passcode twice.
+
+125
+00:11:42,530 --> 00:11:48,380
+Now, even if someone holds your phone, they can't open your Telegram.
+
+126
+00:11:49,680 --> 00:11:53,910
+What if you have already clicked a link or opened a file by mistake?
+
+127
+00:11:53,910 --> 00:11:59,080
+Don't panic, and don't hide it. One: disconnect from the internet or Wi-Fi at once.
+
+128
+00:11:59,080 --> 00:12:01,890
+Two: change your password, if you entered it.
+
+129
+00:12:01,890 --> 00:12:07,680
+Three: report to the IT Helpdesk and the GRC team right away — say what you clicked and when.
+
+130
+00:12:07,680 --> 00:12:10,480
+Reporting fast can protect the whole company.
+
+131
+00:12:11,930 --> 00:12:18,730
+To sum up: 12+ character passwords, unique per account, with 2FA.
+
+132
+00:12:18,730 --> 00:12:23,260
+HTTPS only, and no sensitive info on public sites.
+
+133
+00:12:23,260 --> 00:12:27,320
+Lock your screen and secure documents when away.
+
+134
+00:12:27,320 --> 00:12:30,050
+Keep devices updated, and report a loss immediately.
+
+135
+00:12:30,050 --> 00:12:34,240
+Know your data: Public, Internal, Confidential, Restricted.
+
+136
+00:12:34,240 --> 00:12:38,270
+Pause before you click, verify, and report anything odd.
+
+137
+00:12:38,270 --> 00:12:42,960
+Enable MFA, check sessions, and don't auto-trust attachments.
+
+138
+00:12:42,960 --> 00:12:48,020
+And compliance protects client trust and our business.
+
+139
+00:12:49,320 --> 00:12:55,160
+Now it's time to test your knowledge! Scan this QR code to take the quiz.
+
+140
+00:12:55,160 --> 00:12:55,960
+Good luck!
+
+141
+00:12:57,260 --> 00:13:03,180
+Thank you all for your attention! Remember: information security is everyone's responsibility.
+
+142
+00:13:03,180 --> 00:13:10,490
+If you have any questions or need more clarification, contact the GRC team by the phone numbers or emails on screen.
+
+143
+00:13:10,490 --> 00:13:12,700
+I'm the GRC team's robot — goodbye!
